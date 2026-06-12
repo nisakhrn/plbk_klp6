@@ -1,4 +1,4 @@
-# FaceClean – Denoising Autoencoder for Face Images
+# FaceClean – Denoising Autoencoder
 FaceClean merupakan aplikasi berbasis Artificial Intelligence yang digunakan untuk mengurangi noise pada citra wajah menggunakan model Convolutional Autoencoder (CAE). Sistem ini bertujuan untuk meningkatkan kualitas gambar wajah dengan tetap mempertahankan detail penting seperti mata, hidung, dan bibir. Hasil denoising dapat digunakan sebagai tahap pra-pemrosesan sebelum citra digunakan pada sistem pengenalan wajah (Face Recognition) maupun aplikasi pengolahan citra lainnya.
 
 ## Fitur Utama
@@ -14,24 +14,24 @@ FaceClean merupakan aplikasi berbasis Artificial Intelligence yang digunakan unt
 
 ## Komponen yang Digunakan
 ## Frontend
-Next.js
-React
-TypeScript
-Tailwind CSS
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
 
 ## Backend
-Python
-Flask
-TensorFlow / Keras
-NumPy
-Pillow (PIL)
+- Python
+- Flask
+- TensorFlow / Keras
+- NumPy
+- Pillow (PIL)
 
 ## Model Artificial Intelligence
-Convolutional Autoencoder (CAE)
-Encoder Layer
-Decoder Layer
-Skip Connection
-Gaussian Noise Augmentation
+- Convolutional Autoencoder (CAE)
+- Encoder Layer
+- Decoder Layer
+- Skip Connection
+- Gaussian Noise Augmentation
 
 ## Alur Kerja Sistem
 1. Pengguna mengunggah gambar wajah melalui halaman denoising.
