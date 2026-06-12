@@ -1,5 +1,5 @@
 # FaceClean – Denoising Autoencoder for Face Images
-FaceClean adalah aplikasi full‑stack yang melakukan pembersihan noise (denoising) pada citra wajah menggunakan Convolutional Autoencoder di sisi backend, dan antarmuka web interaktif di sisi frontend.
+FaceClean merupakan aplikasi berbasis Artificial Intelligence yang digunakan untuk mengurangi noise pada citra wajah menggunakan model Convolutional Autoencoder (CAE). Sistem ini bertujuan untuk meningkatkan kualitas gambar wajah dengan tetap mempertahankan detail penting seperti mata, hidung, dan bibir. Hasil denoising dapat digunakan sebagai tahap pra-pemrosesan sebelum citra digunakan pada sistem pengenalan wajah (Face Recognition) maupun aplikasi pengolahan citra lainnya.
 
 ## Fitur Utama
 - Landing page modern dengan penjelasan singkat sistem dan tombol Start.
@@ -11,6 +11,36 @@ FaceClean adalah aplikasi full‑stack yang melakukan pembersihan noise (denoisi
 - Arsitektur terpisah:
   - `backend/` untuk API model autoencoder.
   - `frontend/` untuk UI (Next.js App Router).
+
+## Komponen yang Digunakan
+## Frontend
+Next.js
+React
+TypeScript
+Tailwind CSS
+
+## Backend
+Python
+Flask
+TensorFlow / Keras
+NumPy
+Pillow (PIL)
+
+## Model Artificial Intelligence
+Convolutional Autoencoder (CAE)
+Encoder Layer
+Decoder Layer
+Skip Connection
+Gaussian Noise Augmentation
+
+## Alur Kerja Sistem
+1. Pengguna mengunggah gambar wajah melalui halaman denoising.
+2. Frontend mengirim gambar ke endpoint API.
+3. Backend menerima dan melakukan preprocessing gambar.
+4. Model Convolutional Autoencoder memproses gambar untuk mengurangi noise.
+5. Backend mengirim hasil denoising kembali ke frontend.
+6. Frontend menampilkan perbandingan gambar sebelum dan sesudah denoising.
+7. Pengguna dapat mengunduh hasil gambar yang telah diproses.
 
 ## Menjalankan Backend
 1. Masuk ke folder backend
@@ -31,7 +61,6 @@ FaceClean adalah aplikasi full‑stack yang melakukan pembersihan noise (denoisi
 ## Konfigurasi Endpoint API
 Secara default, route frontend `/api/denoise` di `frontend/app/api/denoise/route.ts` meneruskan request ke backend Python. Jika port backend berbeda, sesuaikan URL di file tersebut.
 
-
 ## Cara Pakai Aplikasi
 1. Buka `http://localhost:3000`.
 2. Klik tombol **Start** untuk menuju halaman denoising.
@@ -40,11 +69,5 @@ Secara default, route frontend `/api/denoise` di `frontend/app/api/denoise/route
 5. Tunggu proses selesai, lalu lihat perbandingan Input dan Output.
 6. Klik **Download** untuk menyimpan hasil citra yang sudah dibersihkan.
 
-## Lisensi & Kredit Aset
-- Model dan kode mengikuti lisensi tugas/penelitian yang kamu gunakan.
-- Ilustrasi 3D pada landing page diambil dari sumber bebas (Unsplash/IconScout/Icons8). Cantumkan kredit sesuai lisensi aset yang dipakai.
-
 Link collab untuk Training:
 https://colab.research.google.com/drive/1fI8DbDtjAGXTbbZHLj74x8eKDIAAf24H?usp=sharing
-
-
